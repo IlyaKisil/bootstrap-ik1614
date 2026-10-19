@@ -81,8 +81,8 @@
     conflictstyle = diff3
 [mergetool]
     prompt = false
-[column]
-    ui = auto
+; [column]
+;     ui = auto
 [branch]
     sort = -committerdate
 [tag]
