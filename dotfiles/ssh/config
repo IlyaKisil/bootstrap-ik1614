@@ -13,6 +13,8 @@ HOST *
     UseKeychain yes
     AddKeysToAgent yes
     ForwardAgent yes
+    CASignatureAlgorithms ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,ssh-ed25519,rsa-sha2-512,rsa-sha2-256,ssh-rsa
+    KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512,sntrup761x25519-sha512@openssh.com,curve25519-sha256,ecdh-sha2-nistp256
 
 ### GitHub Personal
 HOST IlyaKisil.github.com
